@@ -1,0 +1,17 @@
+# --- Data: course files stay on each computer, not on GitHub ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Jupyter / Python clutter ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --- Editors and operating systems ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
