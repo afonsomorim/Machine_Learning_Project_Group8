@@ -1,17 +1,15 @@
-# --- Data: course files stay on each computer, not on GitHub ---
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# competition data and everything the notebooks write: not part of the repository
+data/*
+!data/README.md
+submissions/
 
-# --- Jupyter / Python clutter ---
-.ipynb_checkpoints/
+# Python and Jupyter
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 
-# --- Editors and operating systems ---
+# editors and operating systems
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-desktop.ini
