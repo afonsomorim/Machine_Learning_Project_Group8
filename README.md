@@ -88,4 +88,4 @@ Select `homework_group08_2nd_submission` as the notebook kernel, then place the 
 | Afonso Morim | 20260593 |
 | Daniel Martins | 20261119 |
 | Joel Clement-Holder | 20250538 |
-| Rosalina Vieira | 20250516 |
+| Marlene Vieira | 20250516 |
